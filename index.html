@@ -364,6 +364,7 @@ const PHASES = [
 
   {a:"kinggnu", tour:"10th Anniversary “KICKOFF”", name:"CLUB GNU 最速先行", kind:"range", start:"2026-10-05T18:00+09:00", end:"2026-10-24T23:59+09:00", result:"2026-11-03T15:00+09:00", memo:"FC 會員限定・因伺服器維修延長到 10/24・付款到 11/8 23:59"},
   {a:"kinggnu", tour:"10th Anniversary “KICKOFF”", name:"CLUB GNU 2 次受付", kind:"range", start:"2026-11-10T18:00+09:00", end:"2026-11-19T23:59+09:00", result:"2026-12-02T15:00+09:00", memo:"FC 會員限定・只有指定席 ¥14,000・付款到 12/6 23:59・ローチケ App 電子票・禁止轉售"},
+  {a:"kinggnu", tour:"10th Anniversary “KICKOFF”", name:"Pontaパス會員限定 先行（抽選）", kind:"range", start:"2026-12-07T18:00+09:00", end:"2026-12-16T23:59+09:00", result:"2026-12-23T15:00+09:00", url:"https://cpn.livepocket.jp/kinggnu-kickoff/index.html", memo:"KDDI 協賛・需 Pontaパス 會員・只有指定席 ¥14,000（東京：Arena／看台；大阪含 Balcony 席）・4 場共通抽選・禁止轉售"},
   {a:"kinggnu", tour:"10th Anniversary “KICKOFF”", name:"一般發售", kind:"tba", memo:"尚未公布"},
 
   {a:"suisei", tour:"ARENA TOUR 2026 “Once Upon a Stellar”", name:"星詠み FC 最速先行", kind:"range", start:"2026-03-22T21:00+09:00", end:"2026-04-06T23:59+09:00", memo:"FC 會員限定"},
@@ -455,9 +456,9 @@ const TOURS = [
   {id:"yonezu-world", a:"yonezu", title:"KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST", facts:[["世界","11 都市"],["台北票價","NT$1,800–5,980"],["台北售票","遠大 Ticket Plus"]],
    shows:[["2026-12-26","台北","臺北大巨蛋"],["2026-12-27","台北","臺北大巨蛋"],["2027-01-14","首爾","INSPIRE ARENA"],["2027-01-16","首爾","INSPIRE ARENA"],["2027-01-17","首爾","INSPIRE ARENA"],["2027-01-29","新加坡","Singapore Indoor Stadium・20:00"],["2027-01-30","新加坡","Singapore Indoor Stadium・20:00・追加場"],["2027-02-04","奧克蘭","Oakland Arena"],["2027-02-06","洛杉磯","The Kia Forum"],["2027-02-09","墨西哥市","Palacio de los Deportes"],["2027-02-12","紐華克","Prudential Center"],["2027-02-14","多倫多","Scotiabank Arena"],["2027-02-24","倫敦","The O2 Arena"],["2027-02-26","巴黎","Accor Arena"],["2027-02-28","阿姆斯特丹","Ziggo Dome"]],
    note:"共 11 城 15 場。台北場 15:00 入場、18:00 開演。新加坡 1/30 是官方 10/22 公布的追加場。海外各站售票由當地主辦負責。"},
-  {id:"kinggnu", a:"kinggnu", title:"King Gnu 10th Anniversary Opening Live “KICKOFF”", facts:[["日本","2 巨蛋 4 場"],["指定席","¥14,000"],["SS指定席","¥16,000（僅最速先行）"],["申請","CLUB GNU"]],
+  {id:"kinggnu", a:"kinggnu", title:"King Gnu 10th Anniversary Opening Live “KICKOFF”", facts:[["日本","2 巨蛋 4 場"],["指定席","¥14,000"],["SS指定席","¥16,000（僅最速先行）"],["東京 Balcony 席","¥15,000"],["申請","CLUB GNU／Pontaパス"]],
    shows:[["2027-02-17","東京","東京ドーム・18:30"],["2027-02-18","東京","東京ドーム・18:30"],["2027-03-13","大阪","京セラドーム大阪・17:00"],["2027-03-14","大阪","京セラドーム大阪・17:00"]],
-   note:"結成 10 週年紀念公演。申請資料要和 CLUB GNU 會員資料一致，否則可能視為落選。"},
+   note:"結成 10 週年紀念公演。申請資料要和 CLUB GNU 會員資料一致，否則可能視為落選。11/30 公布 Pontaパス會員限定先行（12/7 18:00 起），不是 FC 會員也能申請。另有著席限定指定席 ¥14,000。5 歲以下不能入場。"},
   {id:"kinggnu-us", a:"kinggnu", title:"King Gnu US TOUR '27", facts:[["美國","2 城 4 場"],["售票","Ticketmaster"]],
    shows:[["2027-03-26","洛杉磯","The Wiltern・售完"],["2027-03-27","洛杉磯","The Wiltern・追加場"],["2027-04-02","紐約","Brooklyn Paramount・售完"],["2027-04-03","紐約","Brooklyn Paramount・追加場"]],
    note:"11/7 公布兩場追加場。美國場透過 Ticketmaster 售票。"},
@@ -525,7 +526,7 @@ const TOURS = [
 
 const SOURCES = {
   yonezu:[["官方售票","https://ticket.kenshiyonezu.jp/tour/2026"],["THE FIRST TIMES","https://www.thefirsttimes.jp/news/0000840280/"],["Real Sound","https://realsound.jp/2026/10/post-2555048.html"],["台北場整理","https://www.shinygoods.tw/kenshi-yonezu-taipei-dome-2026-concert-guide"],["商業周刊","https://www.businessweekly.com.tw/style/blog/3023463"]],
-  kinggnu:[["CLUB GNU","https://clubgnu.com/10th_KICKOFF/"],["Sony Music 票務詳情","https://www.sonymusic.co.jp/artist/kinggnu/info/587088"],["官方延長公告","https://www.sonymusic.co.jp/artist/kinggnu/info/587876"],["US TOUR '27","https://www.sonymusic.co.jp/artist/kinggnu/info/588333"]],
+  kinggnu:[["CLUB GNU","https://clubgnu.com/10th_KICKOFF/"],["Sony Music 票務詳情","https://www.sonymusic.co.jp/artist/kinggnu/info/587088"],["官方延長公告","https://www.sonymusic.co.jp/artist/kinggnu/info/587876"],["US TOUR '27","https://www.sonymusic.co.jp/artist/kinggnu/info/588333"],["Pontaパス先行公告","https://www.sonymusic.co.jp/artist/kinggnu/info/589012"]],
   suisei:[["MGO Midnight Mission 官方","https://midnight-grand-orchestra.jp/midnight-mission-re-ignition/"],["MoguLive：改為免費","https://www.moguravr.com/?p=380293"],["星詠み 售票列表","https://hoshimachi-suisei-fc.jp/s/hs/ticket/list"],["星詠み 巡演票務","https://hoshimachi-suisei-fc.jp/s/hs/page/arena_tour_2026_ticket"],["ぱじゃまぱーてぃー Vol.2","https://hoshimachi-suisei-fc.jp/s/hs/page/pajamaparty"],["大分場 FC 受付","https://hoshimachi-suisei-fc.jp/s/hs/ticket/detail/261106"],["ぴあ 九州・沖縄受付","https://w.pia.jp/t/hsfmtg-v2/"],["Project: Allegro","https://hoshimachi-suisei-fc.jp/Project_Allegro/"],["PR TIMES","https://prtimes.jp/main/html/rd/p/000000188.000170825.html"],["音樂ナタリー","https://natalie.mu/music/news/665040"]],
   yoasobi:[["官方：韓國高陽終場","https://www.yoasobi-music.jp/news/588606"],["韓國場官方售票連結頁","https://to.livet.one/YOASOBI2027"],["官方：巡演改名與場次","https://www.yoasobi-music.jp/news/588376"],["官方：官方轉售","https://www.yoasobi-music.jp/news/587745"],["官方：一般發售","https://www.yoasobi-music.jp/news/587488"],["官方：台北場售完","https://www.yoasobi-music.jp/news/587197"],["巡演特設頁","https://www.yoasobi-music.jp/special/superplanet/"],["ローチケ 轉售","https://l-tike.com/yoasobi/"],["商業周刊","https://www.businessweekly.com.tw/style/blog/3022368"]],
   zutomayo:[["官方巡演頁","https://zutomayo.net/apicula/"],["音樂ナタリー","https://natalie.mu/music/news/694085"]],
@@ -597,7 +598,7 @@ const PHASE_URL=[
   ["tuki","COUNTDOWN","","https://countdownjapan.jp/2627/news/5987/"],
   ["tuki","COUNTDOWN","","https://countdownjapan.jp/2627/ticket/"],
 ];
-const HOSTS={"eplus.jp":"e+","tixplus.jp":"チケプラ","w.pia.jp":"チケットぴあ","ticketplus.com.tw":"遠大售票","kklivetw.kktix.cc":"KKTIX","tkglobal.melon.com":"Melon Ticket","www.sistic.com.sg":"SISTIC","yyk1.ka-ruku.com":"センチュリー・ネットチケット","member.vaundy.jp":"Vaundy FC","hoshimachi-suisei-fc.jp":"星詠み FC","clubgnu.com":"CLUB GNU","radiocrazy.fm":"RADIO CRAZY","countdownjapan.jp":"COUNTDOWN JAPAN"};
+const HOSTS={"eplus.jp":"e+","tixplus.jp":"チケプラ","w.pia.jp":"チケットぴあ","ticketplus.com.tw":"遠大售票","kklivetw.kktix.cc":"KKTIX","tkglobal.melon.com":"Melon Ticket","www.sistic.com.sg":"SISTIC","yyk1.ka-ruku.com":"センチュリー・ネットチケット","member.vaundy.jp":"Vaundy FC","hoshimachi-suisei-fc.jp":"星詠み FC","clubgnu.com":"CLUB GNU","cpn.livepocket.jp":"Pontaパス 特設頁","radiocrazy.fm":"RADIO CRAZY","countdownjapan.jp":"COUNTDOWN JAPAN"};
 function ticketUrl(p){
   if(p.url) return p.url;
   const o=PHASE_URL.find(([a,t,n])=>a===p.a&&p.tour.includes(t)&&p.name.includes(n)); if(o) return o[3];
