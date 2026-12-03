@@ -448,6 +448,9 @@ const PHASES = [
   {a:"suisei", tid:"suisei-bansan", homeHide:true, tour:"星降る晩餐会 tuki. × 星街すいせい", name:"一般發售（先着）", kind:"range", start:"2026-10-31T10:00+09:00", end:"2026-12-19T23:59+09:00", memo:"e+・和 tuki. 的合演，FC 先行已結束"},
   {a:"tuki", tid:"tuki-fes", city:"大阪", tour:"FM802 RADIO CRAZY 2026", name:"官方第 5 次抽選＋ぴあ／ローチケ抽選", kind:"range", start:"2026-11-06T00:00+09:00", end:"2026-11-15T23:59+09:00", memo:"音樂祭票・ぴあ到 11/16、ローチケ到 11/17・海外可用 e+ 國際先着"},
   {a:"tuki", tid:"tuki-fes", city:"千葉", tour:"COUNTDOWN JAPAN 26/27", name:"官方轉售（抽選配對）", kind:"range", start:"2026-12-07T16:00+09:00", end:"2026-12-14T16:00+09:00", memo:"音樂祭票全日售完・只能透過官方轉售，禁止私下轉讓"},
+  {a:"iu", tid:"iu-world27", city:"高雄", tour:"2027 IU WORLD TOUR CONCERT 高雄場", name:"售票（iMe TW 主辦）", kind:"tba", memo:"票價、售票日期、平台、會員預售都還沒公布"},
+  {a:"iu", tid:"iu-world27", city:"台北", tour:"2027 IU WORLD TOUR CONCERT 台北場", name:"售票（遠雄創藝 主辦）", kind:"tba", memo:"票價、售票日期、平台、會員預售都還沒公布"},
+  {a:"iu", tid:"iu-world27", city:"東京", tour:"2027 IU WORLD TOUR CONCERT 東京巨蛋場", name:"日本售票", kind:"tba", memo:"先行方式與發售日都還沒公布・韓國女歌手首次東京巨蛋單獨公演"},
   {a:"iu", tid:"iu-goyang", tour:"高陽綜合運動場 單獨演唱會", name:"演唱會售票", kind:"tba", cancelled:true, memo:"7/20 IU 因耳咽管開放症惡化宣布取消・新的演出日期還沒公布"},
 ];
 
@@ -524,9 +527,12 @@ const TOURS = [
   {id:"tuki-fes", a:"tuki", title:"tuki. 音樂祭演出", facts:[["大阪","RADIO CRAZY 1DAY ¥13,500"],["千葉","COUNTDOWN JAPAN（已售完）"]],
    shows:[["2026-12-26","大阪","FM802 RADIO CRAZY 2026・インテックス大阪"],["2026-12-29","千葉","COUNTDOWN JAPAN 26/27・幕張メッセ・EARTH STAGE 12:10〜"]],
    note:"音樂祭票是整天的票，tuki. 的演出時段還沒公布。CDJ 是她第一次上音樂祭。"},
+  {id:"iu-world27", a:"iu", title:"2027 IU WORLD TOUR CONCERT", facts:[["台灣","高雄 2 場＋台北 2 場"],["日本","東京巨蛋 2 場"],["全巡演","第一波 10 城 19 場"]],
+   shows:[["2027-01-16","曼谷","Rajamangala National Stadium"],["2027-01-17","曼谷","Rajamangala National Stadium"],["2027-01-30","布拉干","Philippine Sports Stadium"],["2027-01-31","布拉干","Philippine Sports Stadium"],["2027-02-13","高雄","高雄世運主場館"],["2027-02-14","高雄","高雄世運主場館"],["2027-02-27","雪梨","ENGIE Stadium"],["2027-03-06","新加坡","National Stadium"],["2027-03-07","新加坡","National Stadium"],["2027-03-27","吉隆坡","Bukit Jalil 國家體育場"],["2027-03-28","吉隆坡","Bukit Jalil 國家體育場"],["2027-04-07","東京","東京ドーム"],["2027-04-08","東京","東京ドーム"],["2027-04-17","台北","台北大巨蛋"],["2027-04-18","台北","台北大巨蛋"],["2027-04-24","香港","啟德主場館"],["2027-04-25","香港","啟德主場館"],["2027-05-08","雅加達","Jakarta International Stadium"],["2027-05-09","雅加達","Jakarta International Stadium"]],
+   note:"11/23 IU 官方社群公布巡演海報與第一波日程。高雄場由 iMe TW、台北場由遠雄創藝主辦。韓國場（含終場）之後公布，可能在秋天。各地售票時間、票價、粉絲俱樂部（UAENA）先行都還沒公布。"},
   {id:"iu-goyang", a:"iu", title:"IU 高陽綜合運動場 單獨演唱會（已取消）", facts:[["韓國","高陽綜合運動場 主競技場"],["原訂","2026 年 9 月（日期未公開）"],["狀態","已取消"]],
    shows:[],
-   note:"3/27 公布 9 月在高陽體育場開唱，7/20 IU 因耳咽管開放症惡化取消，第 6 張正規專輯也延後。IU 說最晚 2027 年初回歸，經紀公司 EDAM 表示新的演出日期會另行公告，目前（11/19）還沒有任何場次或售票資訊。"},
+   note:"3/27 公布 9 月在高陽體育場開唱，7/20 IU 因耳咽管開放症惡化取消，第 6 張正規專輯也延後。IU 說最晚 2027 年初回歸，經紀公司 EDAM 表示新的演出日期會另行公告，11/23 已公布 2027 世界巡演（見上方），韓國場日期之後公布。"},
 ];
 
 const SOURCES = {
@@ -539,7 +545,7 @@ const SOURCES = {
   fujii:[["Prema World Tour 官方","https://hehn.fujiikaze.com/pwt/"],["e+ 大阪最終受付","https://eplus.jp/fujiikaze2026/add-osaka/"],["鋼琴獨奏會官方","https://hehn.fujiikaze.com/fpr/"],["官方消息（一般抽選）","https://fujiikaze.com/news-article/news260421/"],["官方消息（2 次抽選）","https://fujiikaze.com/news-article/news260810/"],["e+ 大阪轉讓","https://eplus.jp/fujiikaze2026/trade-osaka/"],["e+ 東京轉讓","https://eplus.jp/fujiikaze2026/trade-tokyo/"],["KKTIX 高雄","https://kklivetw.kktix.cc/events/34473ba4"],["Melon 首爾","https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=213396"],["LIGNEA","https://lignea.co.jp/fujiikaze-ticket/"]],
   vaundy:[["官方消息（千葉追加場）","https://vaundy.jp/news/detail/11145"],["FC 巡演頁","https://member.vaundy.jp/feature/ARENATOUR_2728?lang=ja"],["FC 追加場受付","https://member.vaundy.jp/news/detail/11328"],["HORO 巡演頁","https://member.vaundy.jp/feature/ASIAARENATOUR_2026"]],
   tuki:[["官方巡演消息","https://tuki-official.net/contents/1094029"],["e+ 巡演","https://eplus.jp/tuki.2026/"],["星降る晩餐会 官方","https://tuki-official.net/contents/1104832"],["e+ 星降る晩餐会","https://eplus.jp/hoshifuru_bansankai/"],["RADIO CRAZY 出演","https://tuki-official.net/contents/1125635"],["RADIO CRAZY 售票","https://radiocrazy.fm/ticket/"],["CDJ 出演","https://tuki-official.net/contents/1118768"],["CDJ 售票","https://countdownjapan.jp/2627/ticket/"]],
-  iu:[["EDAM 公告","https://www.edam-ent.com/html/sub02/sub02_0201.php?vType=list&bbsCode=b_notice02&page=1"],["Dispatch：9 月高陽開唱","https://www.dispatch.co.kr/2340577"],["Daum：取消演唱會","https://v.daum.net/v/20260721071809924?f=p"],["Nate：2027 年初回歸","https://m.news.nate.com/view/20260720n34781"]],
+  iu:[["體育京鄉：2027 世巡公布","https://sports.khan.co.kr/en/article/202611230223007/"],["Bandwagon：完整日程","https://www.bandwagon.asia/articles/iu-brings-2027-world-tour-to-bangkok-bulacan-singapore-kuala-lumpur-jakarta-more-in-2027"],["Yahoo 新聞：台灣 4 場","https://tw.news.yahoo.com/%E7%9D%BD%E9%81%953%E5%B9%B4-iu%E4%B8%96%E5%B7%A1%E6%BC%94%E5%94%B1%E6%9C%83%E5%AE%A3%E5%B8%83%E4%BE%86%E5%8F%B0-%E6%98%8E%E5%B9%B42%E6%9C%88%E9%AB%98%E9%9B%84-4%E6%9C%88%E5%8F%B0%E5%8C%97%E9%80%A3%E5%94%B14%E5%A0%B4-005104920.html"],["TVBS：台灣場整理","https://news.tvbs.com.tw/entertainment/jk-pop/4055274"],["EDAM 公告","https://www.edam-ent.com/html/sub02/sub02_0201.php?vType=list&bbsCode=b_notice02&page=1"],["Dispatch：9 月高陽開唱","https://www.dispatch.co.kr/2340577"],["Daum：取消演唱會","https://v.daum.net/v/20260721071809924?f=p"],["Nate：2027 年初回歸","https://m.news.nate.com/view/20260720n34781"]],
 };
 
 const WD=["日","一","二","三","四","五","六"];
